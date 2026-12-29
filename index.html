@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vaishnavi Prabhu, digital marketing manager in Pune. Meta Ads, Google Ads, SEO, social media and creative.">
+<title>Vaishnavi Prabhu portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout concept: neo-brutalist "sticker sheet". Heavy ink outlines, offset shadows, tilted stickers, one running ticker, real campaign numbers as the centrepiece. */
+:root{
+  --bg:#F2F4FB; --surface:#FFFFFF; --ink:#14122E; --muted:#4B4A66;
+  --line:#14122E; --shadow:#14122E;
+  --blue:#3A2BFF; --on-blue:#FFFFFF; --link:#3A2BFF;
+  --coral:#FF5A47; --sun:#FFCF3F; --mint:#3EE0A6; --on-color:#14122E;
+  --font-display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --font-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#100E24; --surface:#1B1838; --ink:#F2F4FB; --muted:#B5B3D4;
+    --line:#F2F4FB; --shadow:#5547FF; --blue:#5547FF; --link:#B3ACFF; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#100E24; --surface:#1B1838; --ink:#F2F4FB; --muted:#B5B3D4;
+  --line:#F2F4FB; --shadow:#5547FF; --blue:#5547FF; --link:#B3ACFF; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55;margin:0}
+h1,h2,h3{font-family:var(--font-display);margin:0;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+a{color:var(--link)}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(44px,7vw,88px)}
+.eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;margin-top:10px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--shadow)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 1rem var(--font-body);padding:13px 20px;border:2px solid var(--line);border-radius:999px;background:var(--sun);color:var(--on-color);text-decoration:none;box-shadow:4px 4px 0 var(--shadow);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--shadow)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shadow)}
+.btn.alt{background:var(--surface);color:var(--ink)}
+.btn.blue{background:var(--blue);color:var(--on-blue)}
+
+/* nav */
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
+.logo{font-family:var(--font-display);font-weight:800;font-size:1.25rem;display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--coral);color:var(--on-color);border:2px solid var(--line);font-size:1rem}
+.links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.links a.l{color:var(--ink);text-decoration:none;font-weight:500;padding:8px 12px;border-radius:999px}
+.links a.l:hover{background:var(--sun);color:var(--on-color)}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,64px) clamp(44px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(2.7rem,8.2vw,6rem);font-weight:800}
+.hero h1 .swap{display:inline-block;background:var(--sun);color:var(--on-color);padding:0 .14em;border:3px solid var(--line);border-radius:.18em;transform:rotate(-2deg);box-shadow:5px 5px 0 var(--shadow)}
+.hero .sub{font-size:1.2rem;max-width:34em;margin-top:22px;color:var(--muted)}
+.hero .sub strong{color:var(--ink)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.stage{position:relative;min-height:380px}
+.monogram{position:absolute;top:0;left:0;width:150px;height:150px;border-radius:50%;background:var(--coral);border:3px solid var(--line);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:3.6rem;color:var(--on-color);transform:rotate(-8deg);box-shadow:6px 6px 0 var(--shadow)}
+.latest{position:absolute;right:0;bottom:0;left:60px;padding:22px 22px 20px;transform:rotate(1.5deg)}
+.latest .big{font-family:var(--font-display);font-weight:800;font-size:clamp(3.2rem,8vw,4.8rem);line-height:1;margin-top:6px;font-variant-numeric:tabular-nums}
+.latest .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pill{font-family:var(--font-mono);font-size:.76rem;font-weight:700;padding:5px 10px;border:2px solid var(--line);border-radius:999px;background:var(--mint);color:var(--on-color);white-space:nowrap}
+.pill.sun{background:var(--sun)} .pill.coral{background:var(--coral)} .pill.plain{background:var(--surface);color:var(--ink)}
+.sticker{position:absolute;font-family:var(--font-display);font-weight:800;padding:8px 14px;border:2px solid var(--line);border-radius:10px;box-shadow:3px 3px 0 var(--shadow);color:var(--on-color)}
+.s1{top:18px;right:6px;background:var(--mint);transform:rotate(7deg)}
+.s2{top:96px;right:60px;background:var(--sun);transform:rotate(-5deg)}
+.s3{top:170px;right:0;background:var(--blue);color:var(--on-blue);transform:rotate(4deg)}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--bg);border-block:3px solid var(--line);overflow:hidden;transform:rotate(-1deg);margin-block:8px}
+.track{display:flex;width:max-content;animation:run 32s linear infinite}
+.track span{font-family:var(--font-display);font-weight:800;font-size:1.5rem;padding:14px 26px;white-space:nowrap}
+.track span:nth-child(3n){color:var(--sun)} .track span:nth-child(3n+1){color:var(--mint)}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:34px}
+.num{padding:22px}
+.num .v{font-family:var(--font-display);font-weight:800;font-size:clamp(3rem,6vw,4.4rem);line-height:1;font-variant-numeric:tabular-nums}
+.num p{margin-top:10px;color:var(--muted)}
+.num:nth-child(1){background:var(--sun);color:var(--on-color)} .num:nth-child(2){background:var(--mint);color:var(--on-color)} .num:nth-child(3){background:var(--coral);color:var(--on-color)}
+.num:nth-child(1) p,.num:nth-child(2) p,.num:nth-child(3) p{color:var(--on-color)}
+
+/* board */
+.board-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.board-head p.lede{max-width:34em;color:var(--muted);margin-top:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{font:700 .9rem var(--font-body);padding:9px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.tab[aria-pressed="true"],.tab[aria-selected="true"]{background:var(--blue);color:var(--on-blue)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.board{margin-top:20px;padding:8px 18px 14px}
+.crow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,2fr) auto auto;gap:6px 22px;align-items:center;padding:16px 0;border-bottom:2px dashed color-mix(in srgb,var(--line) 30%,transparent)}
+.crow:last-child{border-bottom:0}
+.cname{font-family:var(--font-display);font-weight:700;font-size:1.15rem;line-height:1.15}
+.cmeta{font-family:var(--font-mono);font-size:.74rem;color:var(--muted);margin-top:3px}
+.bar{height:26px;border:2px solid var(--line);border-radius:8px;background:var(--bg);overflow:hidden;position:relative}
+.bar i{display:block;height:100%;background:var(--blue);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.bar em{position:absolute;left:10px;top:50%;transform:translateY(-50%);font:700 .76rem var(--font-mono);font-style:normal;color:var(--on-blue);mix-blend-mode:normal;text-shadow:0 0 3px var(--blue)}
+.cpl{font-family:var(--font-mono);font-weight:700;font-size:1rem;padding:6px 12px;border:2px solid var(--line);border-radius:10px;color:var(--on-color);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cpl.a{background:var(--mint)} .cpl.b{background:var(--sun)} .cpl.c{background:var(--coral)}
+.spend{font-family:var(--font-mono);font-size:.82rem;color:var(--muted);text-align:right;min-width:92px;font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:.86rem;color:var(--muted);align-items:center}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{width:14px;height:14px;border:2px solid var(--line);border-radius:4px;display:inline-block}
+.fine{font-size:.85rem;color:var(--muted);margin-top:12px}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:34px}
+.svc{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.svc:hover{transform:rotate(-1deg) translateY(-3px)}
+.svc .top{padding:12px 18px;border-bottom:2px solid var(--line);font-family:var(--font-mono);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--on-color)}
+.svc:nth-child(4n+1) .top{background:var(--sun)} .svc:nth-child(4n+2) .top{background:var(--mint)} .svc:nth-child(4n+3) .top{background:var(--coral)} .svc:nth-child(4n+4) .top{background:var(--blue);color:var(--on-blue)}
+.svc .body{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.svc h3{font-size:1.45rem;font-weight:800}
+.svc p{color:var(--muted);font-size:.97rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.chip{font-size:.78rem;font-weight:500;padding:3px 9px;border:2px solid var(--line);border-radius:999px;background:var(--bg)}
+
+/* wins */
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:34px}
+.win{padding:24px;display:flex;flex-direction:column;gap:12px}
+.win .m{font-family:var(--font-display);font-weight:800;font-size:clamp(2.8rem,5vw,3.8rem);line-height:1;font-variant-numeric:tabular-nums}
+.win h3{font-size:1.35rem}
+.win p{color:var(--muted)}
+.win .where{font-family:var(--font-mono);font-size:.76rem;color:var(--muted);margin-top:auto}
+
+/* journey */
+.timeline{margin-top:34px;display:grid;gap:18px}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 24px;padding:20px 22px}
+.job .when{font-family:var(--font-mono);font-size:.8rem;font-weight:700;color:var(--muted)}
+.job h3{font-size:1.4rem}
+.job .co{font-weight:700;color:var(--link);margin-top:2px}
+.job ul{margin:10px 0 0;padding-left:1.1em;color:var(--muted)}
+.job li{margin-top:4px}
+.job.now{background:var(--sun);color:var(--on-color)}
+.job.now .when,.job.now ul,.job.now .co{color:var(--on-color)}
+
+/* samples */
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:30px}
+.sample{display:block;padding:28px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.sample:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--shadow)}
+.sample h3{font-size:1.8rem;font-weight:800}
+.sample p{color:var(--muted);margin-top:10px}
+.sample .go{display:inline-block;margin-top:18px;font-weight:700}
+.sample.d1{background:var(--mint);color:var(--on-color)} .sample.d2{background:var(--coral);color:var(--on-color)}
+.sample.d1 p,.sample.d2 p{color:var(--on-color)}
+
+/* contact */
+.contact{background:var(--blue);color:var(--on-blue);border-top:3px solid var(--line)}
+.contact .eyebrow{color:var(--on-blue);opacity:.85}
+.contact .tab{background:var(--surface);color:var(--ink)}
+.contact .tab[aria-selected="true"]{background:var(--sun);color:var(--on-color)}
+.contact h2{font-size:clamp(2.4rem,7vw,5rem);font-weight:800}
+.pitch{max-width:34em;margin-top:16px;font-size:1.15rem;min-height:3.6em}
+.reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+.reach .item{background:var(--surface);color:var(--ink);padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.reach small{font-family:var(--font-mono);font-size:.72rem;color:var(--muted);display:block;text-transform:uppercase;letter-spacing:.1em}
+.reach .val{font-weight:700;overflow-wrap:anywhere;user-select:all}
+.copy{font:700 .8rem var(--font-body);padding:6px 12px;border:2px solid var(--line);border-radius:999px;background:var(--sun);color:var(--on-color);cursor:pointer}
+footer{background:var(--ink);color:var(--bg);padding-block:22px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .stage{min-height:340px}
+  .crow{grid-template-columns:minmax(0,1fr) auto}
+  .crow .bar{grid-column:1 / -1;order:3}
+  .crow .spend{text-align:left;grid-column:1 / -1;order:4}
+  .job{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:480px){
+  .latest{left:20px}
+  .monogram{width:116px;height:116px;font-size:2.8rem}
+  .s2{right:20px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .track{animation:none}
+  .ticker{overflow-x:auto}
+  .bar i,.btn,.svc,.sample{transition:none}
+}
+</style>
+
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>VP</b> Vaishnavi Prabhu</a>
+    <div class="links">
+      <a class="l" href="#results">Results</a>
+      <a class="l" href="#services">Services</a>
+      <a class="l" href="#journey">Journey</a>
+      <a class="l" href="#contact">Contact</a>
+      <a class="btn" href="#contact">Hire me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Digital marketing manager · Pune, India</p>
+      <h1 style="margin-top:14px">I turn ad spend into <span class="swap" id="swap">leads</span>.</h1>
+      <p class="sub">Nearly <strong>5 years</strong> running Meta and Google Ads, SEO, social and creative. I plan the campaign, keep a close eye on cost per lead, and report what the numbers say.</p>
+      <div class="cta">
+        <a class="btn blue" href="#results">See the real numbers</a>
+        <a class="btn alt" href="#contact">Let's talk</a>
+      </div>
+    </div>
+    <div class="stage" aria-label="Latest campaign result">
+      <div class="monogram" aria-hidden="true">VP</div>
+      <span class="sticker s1">Meta Ads</span>
+      <span class="sticker s2">SEO</span>
+      <span class="sticker s3">Reels + design</span>
+      <div class="card latest">
+        <p class="eyebrow">Latest Meta Ads result</p>
+        <div class="big">₹43.29</div>
+        <p>per lead, 258 leads from a property campaign started on 18 Dec.</p>
+        <div class="row"><span class="pill">Kingstate@Torna</span><span class="pill sun">18 Dec 2026</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Meta Ads</span><span>Google Ads</span><span>Lead generation</span><span>SEO</span><span>Cost per lead</span><span>Reels</span><span>Email and CRM</span><span>Influencers</span><span>Analytics</span><span>Creative design</span>
+    <span>Meta Ads</span><span>Google Ads</span><span>Lead generation</span><span>SEO</span><span>Cost per lead</span><span>Reels</span><span>Email and CRM</span><span>Influencers</span><span>Analytics</span><span>Creative design</span>
+  </div>
+</div>
+
+<section id="proof">
+  <div class="wrap">
+    <p class="eyebrow">Proof, not promises</p>
+    <h2 class="h2">What my work has moved</h2>
+    <div class="nums">
+      <div class="card num"><div class="v"><span data-count="30">30</span>%</div><p>Up to this much better ROI on paid campaigns (Google Ads and Meta Ads)</p></div>
+      <div class="card num"><div class="v"><span data-count="50">50</span>%</div><p>Growth in organic website traffic through focused SEO</p></div>
+      <div class="card num"><div class="v"><span data-count="30">30</span>%</div><p>Improvement in key search rankings</p></div>
+      <div class="card num" style="background:var(--surface)"><div class="v"><span data-count="5">5</span>y</div><p style="color:var(--muted)">Across agencies and brands, from SEO to lead generation</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="board-head">
+      <div>
+        <p class="eyebrow">Straight from Ads Manager</p>
+        <h2 class="h2">Meta campaign board</h2>
+        <p class="lede">Real property campaigns for Pancharatna Ventures in Pune, plus one hiring campaign. Sort it by leads or by cost per lead.</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Sort campaigns">
+        <button class="tab" id="sortCpl" aria-pressed="true" type="button">Lowest cost per lead</button>
+        <button class="tab" id="sortLeads" aria-pressed="false" type="button">Most leads</button>
+      </div>
+    </div>
+    <div class="stats">
+      <span class="pill plain">₹6.79 lakh spent</span>
+      <span class="pill plain">106 campaigns</span>
+      <span class="pill plain">1 Oct to 22 Dec 2026</span>
+      <span class="pill" id="sumLeads">2,791 leads on the 9 below</span>
+    </div>
+    <div class="card board" id="board"></div>
+    <div class="legend">
+      <span><i style="background:var(--mint)"></i>Under ₹50 per lead</span>
+      <span><i style="background:var(--sun)"></i>₹50 to ₹100</span>
+      <span><i style="background:var(--coral)"></i>Above ₹100</span>
+    </div>
+    <p class="fine">Figures as shown in Meta Ads Manager on 22 Dec 2026. Cost per lead is per form or Meta lead, as each campaign reports it. Amounts in Indian rupees.</p>
+  </div>
+</section>
+
+<section id="services" style="background:color-mix(in srgb,var(--sun) 14%,var(--bg));border-block:3px solid var(--line)">
+  <div class="wrap">
+    <p class="eyebrow">What you can hand me</p>
+    <h2 class="h2">One person, the whole funnel</h2>
+    <div class="grid">
+      <article class="card svc"><div class="top">Paid media</div><div class="body"><h3>Performance marketing</h3><p>Meta and Google campaigns planned, budgeted and tuned for lead generation, with cost per lead and ROI tracked every week.</p><div class="chips"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">CPL</span></div></div></article>
+      <article class="card svc"><div class="top">Organic</div><div class="body"><h3>SEO and website</h3><p>Keyword research, on-page SEO and search visibility work, plus WordPress updates so the site keeps up.</p><div class="chips"><span class="chip">Search Console</span><span class="chip">SEMrush</span><span class="chip">Ahrefs</span><span class="chip">WordPress</span></div></div></article>
+      <article class="card svc"><div class="top">Social</div><div class="body"><h3>Content and community</h3><p>Content calendars, Reels and Stories across Instagram, Facebook, LinkedIn and YouTube, with real replies to real people.</p><div class="chips"><span class="chip">Instagram</span><span class="chip">LinkedIn</span><span class="chip">YouTube</span></div></div></article>
+      <article class="card svc"><div class="top">Reach</div><div class="body"><h3>Influencers and reputation</h3><p>Sourcing, outreach and partnership talks with creators, plus monitoring brand mentions, comments and messages.</p><div class="chips"><span class="chip">Outreach</span><span class="chip">ORM</span></div></div></article>
+      <article class="card svc"><div class="top">Retention</div><div class="body"><h3>Email and CRM</h3><p>Email campaigns, CRM workflows and lead follow-up so enquiries do not go cold.</p><div class="chips"><span class="chip">Email</span><span class="chip">CRM</span><span class="chip">Lead tracking</span></div></div></article>
+      <article class="card svc"><div class="top">Creative</div><div class="body"><h3>Design that sells</h3><p>Ad creatives, banners, social posts and landing page visuals, built in-house so ads and design speak the same language.</p><div class="chips"><span class="chip">Canva</span><span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Illustrator</span></div></div></article>
+      <article class="card svc"><div class="top">Data</div><div class="body"><h3>Analytics and reports</h3><p>GA4 and Search Console reading, conversion tracking and monthly reports that a busy founder can read in two minutes.</p><div class="chips"><span class="chip">GA4</span><span class="chip">Search Console</span></div></div></article>
+      <article class="card svc"><div class="top">Teamwork</div><div class="body"><h3>Coordination</h3><p>Creative briefs, approvals, timelines and vendors, so teams ship campaigns on time.</p><div class="chips"><span class="chip">Briefs</span><span class="chip">Approvals</span><span class="chip">Timelines</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="wins">
+  <div class="wrap">
+    <p class="eyebrow">Selected wins</p>
+    <h2 class="h2">Three stories, short version</h2>
+    <div class="wins">
+      <article class="card win"><div class="m" style="color:var(--link)">₹43.29</div><h3>Property leads at a low cost</h3><p>Planned and managed Meta Ads campaigns, budgets and lead generation for real estate projects, watching delivery and cost per lead to find the next fix.</p><p class="where">Pancharatna Ventures · 2026</p></article>
+      <article class="card win"><div class="m" style="color:var(--link)">+50%</div><h3>Organic traffic, up by half</h3><p>Focused SEO work took organic traffic up 50% and lifted key search rankings by 30%, backed by monthly reports to stakeholders.</p><p class="where">Codestrup Infotech · 2021 to 2024</p></article>
+      <article class="card win"><div class="m" style="color:var(--link)">+30%</div><h3>Better return on every rupee</h3><p>Integrated campaigns with tuned Google Ads and Meta Ads delivered up to 30% better ROI.</p><p class="where">Codestrup Infotech · 2021 to 2024</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="journey" style="background:color-mix(in srgb,var(--mint) 12%,var(--bg));border-block:3px solid var(--line)">
+  <div class="wrap">
+    <p class="eyebrow">Where I've worked</p>
+    <h2 class="h2">The journey so far</h2>
+    <div class="timeline">
+      <article class="card job now"><div class="when">Sep 2026 to now</div><div><h3>Digital Marketing Manager</h3><div class="co">Pancharatna Ventures Pvt. Ltd., Pune</div><ul><li>Lead planning and social media, with Meta Ads budgets and lead generation for real estate launches.</li><li>Guide the team through briefs, timelines, feedback and approvals.</li></ul></div></article>
+      <article class="card job"><div class="when">May to Aug 2026</div><div><h3>Marketing Manager</h3><div class="co">360 Customizer, Pune</div><ul><li>SEO, email marketing and CRM, with lead and customer communication workflows.</li><li>Coordinated client communication, vendors and day-to-day delivery.</li></ul></div></article>
+      <article class="card job"><div class="when">Jul 2024 to Jan 2026</div><div><h3>Social Media Associate</h3><div class="co">Fifth Estate Agency, Pune</div><ul><li>Influencer sourcing, outreach and partnership negotiation.</li><li>Online reputation management, on-page SEO and ad creatives.</li></ul></div></article>
+      <article class="card job"><div class="when">Sep 2021 to Jul 2024</div><div><h3>Digital Marketing Executive and Graphic Designer</h3><div class="co">Codestrup Infotech Pvt. Ltd., Pune</div><ul><li>Up to 30% better ROI from optimised Google Ads and Meta Ads.</li><li>50% organic traffic growth and 30% better key rankings through SEO.</li><li>WordPress updates, CRM tasks and monthly performance reports.</li></ul></div></article>
+      <article class="card job"><div class="when">Early career</div><div><h3>Digital Marketing Intern</h3><div class="co">Mahesh Tutorials, Pune</div><ul><li>Four months supporting paid campaigns, SEO tasks and community engagement.</li></ul></div></article>
+    </div>
+    <p class="fine" style="margin-top:18px">Education: M.Com (2023) and B.Com (2019), Savitribai Phule Pune University.</p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">See it in full</p>
+    <h2 class="h2">More work, more screens</h2>
+    <div class="samples">
+      <a class="card sample d1" href="https://bit.ly/49CV8L7" target="_blank" rel="noopener"><h3>Digital marketing portfolio</h3><p>Campaigns, dashboards and results from the brands I have worked with.</p><span class="go">Open portfolio →</span></a>
+      <a class="card sample d2" href="https://bit.ly/45yeLle" target="_blank" rel="noopener"><h3>Graphic design portfolio</h3><p>Ad creatives, banners, social posts and landing page visuals.</p><span class="go">Open designs →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Say hello</p>
+    <h2 style="margin-top:10px">Let's make your numbers move.</h2>
+    <div class="tabs" role="tablist" aria-label="I am" style="margin-top:22px">
+      <button class="tab" role="tab" id="t1" aria-selected="true" type="button">I'm hiring</button>
+      <button class="tab" role="tab" id="t2" aria-selected="false" type="button">I have a brand to grow</button>
+    </div>
+    <p class="pitch" id="pitch" role="tabpanel" aria-live="polite"></p>
+    <div class="reach">
+      <div class="card item"><div><small>Email</small><span class="val" id="mail">vaishnaviprabhu16@gmail.com</span></div><button class="copy" type="button" data-target="mail">Copy</button></div>
+      <div class="card item"><div><small>Phone</small><span class="val" id="tel">+91 7768910645</span></div><button class="copy" type="button" data-target="tel">Copy</button></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Vaishnavi Prabhu · Digital marketing manager · Pune</span><span>Portfolio 2026</span></div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // campaign data from Meta Ads Manager, 22 Dec 2026
+  var C = [
+    {n:'Pre-Sales Executive Hiring', d:'11 Dec 2026 · hiring', leads:203, cpl:17.09, spend:3470.28},
+    {n:'Kingstate@Torna', d:'18 Dec 2026', leads:258, cpl:43.29, spend:11168.12},
+    {n:'Kingstate@Torna', d:'17 Dec 2026', leads:179, cpl:77.07, spend:13795.69},
+    {n:'Kingstate @ Bhor', d:'21 Dec 2026 · just launched', leads:25, cpl:96.80, spend:2420.12},
+    {n:'Marathon Hills', d:'Sept 2026 · Meta: high performing', leads:625, cpl:92.32, spend:57702.23},
+    {n:'Marathon Hills video', d:'25 Nov 2026', leads:148, cpl:180.44, spend:26705.76},
+    {n:'Karandi Hills', d:'17 Nov 2026', leads:295, cpl:162.77, spend:48015.97},
+    {n:'Crown Hills, artist creative', d:'23 Sept 2026', leads:573, cpl:166.60, spend:95463.11},
+    {n:'Crown Hills, biker creative', d:'23 Sept 2026 · Meta: high performing', leads:485, cpl:168.95, spend:81942.88}
+  ];
+  var mode = 'cpl';
+  var board = document.getElementById('board');
+  function inr(x){ return '₹' + x.toLocaleString('en-IN', {maximumFractionDigits:0}); }
+  function render(){
+    var rows = C.slice().sort(function(a,b){ return mode==='cpl' ? a.cpl-b.cpl : b.leads-a.leads; });
+    var maxL = Math.max.apply(null, C.map(function(c){return c.leads;}));
+    var maxC = Math.max.apply(null, C.map(function(c){return c.cpl;}));
+    board.innerHTML = rows.map(function(c){
+      var cls = c.cpl < 50 ? 'a' : (c.cpl <= 100 ? 'b' : 'c');
+      var pct = mode==='cpl' ? (c.cpl/maxC*100) : (c.leads/maxL*100);
+      var label = c.leads.toLocaleString('en-IN') + ' leads';
+      return '<div class="crow"><div><div class="cname">'+c.n+'</div><div class="cmeta">'+c.d+'</div></div>'
+        + '<div class="bar" role="img" aria-label="'+label+'"><i style="width:'+pct.toFixed(1)+'%"></i><em>'+label+'</em></div>'
+        + '<span class="cpl '+cls+'">₹'+c.cpl.toFixed(2)+'</span><span class="spend">'+inr(c.spend)+' spent</span></div>';
+    }).join('');
+  }
+  function setSort(m){
+    mode = m;
+    document.getElementById('sortCpl').setAttribute('aria-pressed', m==='cpl');
+    document.getElementById('sortLeads').setAttribute('aria-pressed', m==='leads');
+    render();
+  }
+  document.getElementById('sortCpl').onclick = function(){ setSort('cpl'); };
+  document.getElementById('sortLeads').onclick = function(){ setSort('leads'); };
+  document.getElementById('sumLeads').textContent = C.reduce(function(s,c){return s+c.leads;},0).toLocaleString('en-IN') + ' leads on the ' + C.length + ' below';
+  render();
+
+  // rotating headline word
+  var words = ['leads','rankings','customers','reach'];
+  var i = 0, sw = document.getElementById('swap');
+  if(!reduce){ setInterval(function(){ i = (i+1) % words.length; sw.textContent = words[i]; }, 2200); }
+
+  // count-up (final values are already in the markup)
+  if(!reduce){
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var end = +el.getAttribute('data-count'), t0 = performance.now(), dur = 1100;
+      el.textContent = '0';
+      (function tick(t){
+        var p = Math.min(1, (t - t0) / dur);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if(p < 1) requestAnimationFrame(tick);
+      })(t0);
+    });
+  }
+
+  // contact tabs
+  var pitches = {
+    t1: "Looking for a marketing manager? I plan and run paid, SEO and social end to end, report in plain numbers, and lead the people around the work.",
+    t2: "Want more leads without guessing? Send me your goal and your monthly budget, and I will show you where I would start."
+  };
+  var pitch = document.getElementById('pitch');
+  function pick(id){
+    ['t1','t2'].forEach(function(k){ document.getElementById(k).setAttribute('aria-selected', k===id); });
+    pitch.textContent = pitches[id];
+  }
+  document.getElementById('t1').onclick = function(){ pick('t1'); };
+  document.getElementById('t2').onclick = function(){ pick('t2'); };
+  pick('t1');
+
+  // copy buttons
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-target'));
+      function done(msg){ btn.textContent = msg; setTimeout(function(){ btn.textContent = 'Copy'; }, 1800); }
+      function fallback(){
+        var r = document.createRange(); r.selectNodeContents(el);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        done('Selected');
+      }
+      try{
+        navigator.clipboard.writeText(el.textContent).then(function(){ done('Copied'); }, fallback);
+      }catch(e){ fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
